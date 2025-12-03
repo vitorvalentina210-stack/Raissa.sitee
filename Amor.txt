@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Para Você, Raissa 💗</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background: #fdf2f8;
+            color: #4b0e27;
+            text-align: center;
+        }
+
+        header {
+            padding: 40px 20px;
+        }
+
+        h1 {
+            font-size: 38px;
+            margin-bottom: 10px;
+        }
+
+        p.sub {
+            font-size: 18px;
+            opacity: 0.8;
+        }
+
+        .gallery {
+            margin-top: 30px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .gallery img {
+            width: 85%;
+            max-width: 380px;
+            border-radius: 14px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .frase {
+            font-size: 20px;
+            margin: 25px 20px;
+            font-style: italic;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding: 25px;
+            font-size: 14px;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Para Você, Raissa 💗</h1>
+    <p class="sub">Feito com amor por Vitor</p>
+</header>
+
+<div class="gallery">
+
+    <!-- FOTO 1 -->
+    <img src="foto1.jpg" alt="Foto Raissa 1">
+    <p class="frase">“Se existir amor maior que o meu, eu juro que ainda não vi.”</p>
+
+    <!-- FOTO 2 -->
+    <img src="foto2.jpg" alt="Foto Raissa 2">
+    <p class="frase">“Te dei o sol, te dei o mar… só pra te ver sorrir.”</p>
+
+    <!-- FOTO 3 -->
+    <img src="foto3.jpg" alt="Foto Raissa 3">
+    <p class="frase">“Você é meu final feliz que eu nem sabia que estava procurando.”</p>
+
+    <!-- FOTO 4 -->
+    <img src="foto4.jpg" alt="Foto Raissa 4">
+    <p class="frase">“Meu coração é seu, desde a primeira vez que te vi.”</p>
+
+</div>
+
+<footer>
+    Feito com carinho · Você é o meu melhor capítulo, Raissa ❤️
